@@ -1,16 +1,20 @@
-# React + Vite
+# Mood Song Player
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Mood Song Player ek simple web app hai jisme users apne mood ke hisaab se songs sun sakte hain. Is project mein frontend aur backend dono ka separate development hua hai.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Project Structure
 
-## React Compiler
+- **Frontend:** React + Vite ka use karke banaya gaya hai.
+- **Backend:** JavaScript backend jo API provide karta hai frontend ke liye.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Repository Links
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Frontend repo: [https://github.com/chakshit-002/mood-song-player-frontend](https://github.com/chakshit-002/mood-song-player-frontend)  
+- Backend repo: [https://github.com/chakshit-002/mood-song-player-backend](https://github.com/chakshit-002/mood-song-player-backend)
+
+
+
