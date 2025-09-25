@@ -1,0 +1,30 @@
+.main-container{
+    width: 100%;
+  
+}
+
+.video-container{
+    width: 500px;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+    gap: 10px;
+}
+
+.webCam {
+    width: 470px;
+    height: 320px;
+    border-radius: 10px;
+    background: #000;
+    object-fit: cover;
+}
+
+.detectBtn{
+    padding:10px;
+    cursor: pointer;
+
+}
+.detectBtn:active{
+    scale: 0.97;
+}

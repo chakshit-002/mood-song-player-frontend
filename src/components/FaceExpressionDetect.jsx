@@ -1,6 +1,8 @@
 import React, { useEffect } from 'react'
 import * as faceapi from 'face-api.js';
-import axios from axios;
+import axios from 'axios';
+import { useRef } from 'react';
+import './faceExpDet.css'
 const FaceExpressionDetect = ({setSongs,setIsPlaying}) => {
     const videoRef = useRef(null);
 
@@ -42,12 +44,15 @@ const FaceExpressionDetect = ({setSongs,setIsPlaying}) => {
             }
         }
         
-        axios.get(`http://localhost:3000/songs?mood=${_expression}`)
+        axios.get(`http://localhost:3000/song/myMoodSong?moodName=${_expression}`)
         .then((response)=>{
             console.log(response.data);
+            console.log(_expression)
             setSongs(response.data.songs);
         })
         setIsPlaying(null);
+      
+    
     }
     useEffect(()=>{
         const initialize = async ()=>{
@@ -57,10 +62,10 @@ const FaceExpressionDetect = ({setSongs,setIsPlaying}) => {
         initialize();
     },[])
   return (
-    <div className=''>
-        <div className='video-container'>
-            <video ref={videoRef} autoPlay muted className='webCam'/>
-            <button className='' onClick={DetectMood}>Detect Mood</button>
+    <div className='main-container'>
+        <div className='video-container '>
+            <video ref={videoRef} autoPlay muted className='webCam '/>
+            <button className='detectBtn' onClick={detectMood}>Detect Mood</button>
         </div>
     </div>
   )

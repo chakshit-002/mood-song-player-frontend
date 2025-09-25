@@ -1,0 +1,13 @@
+.mood-songList{
+    width: 100%;
+    padding:10px
+}
+
+.song{
+    display: flex;
+    align-items: center;
+}
+
+/* .song-det{
+
+} */
